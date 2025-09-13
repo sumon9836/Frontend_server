@@ -1,0 +1,21 @@
+{
+  "name": "kaisen-md-dashboard",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot Management Dashboard - Serverless Edition",
+  "engines": {
+    "node": "18.x"
+  },
+  "scripts": {
+    "dev": "node dev-server.js",
+    "start": "node dev-server.js",
+    "build": "echo 'No build step required for static files'",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["whatsapp", "bot", "dashboard", "serverless", "vercel"],
+  "author": "Sumon Developer",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "vercel": "^37.0.0"
+  }
+}
